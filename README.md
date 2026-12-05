@@ -1,6 +1,6 @@
 # Kurot Atlas
 
-Kurot Atlas 是面向游戏开发的序列帧动画编辑器，支持素材复用、时间轴编辑、多参考帧对齐和 MovieClip 图集导出。
+Kurot Atlas 是面向游戏开发的桌面资源编辑器，支持序列帧动画（MovieClip）和位图字体（BitmapFont）。
 
 ## 下载与安装
 
@@ -22,6 +22,10 @@ grep -E '[.]dmg$' SHA256SUMS | shasum -a 256 -c -
 
 ## 开始使用
 
-按 ⌘N 从 PNG 序列创建动画，或按 ⌘O 打开工程或已有 MovieClip。按 ⌘S 保存可继续编辑的工程，按 ⌘E 导出游戏使用的 JSON 和 PNG。
+- **序列帧动画** · 按 ⌘N 从 PNG 序列创建动画，编辑时间轴、复用素材、设置动作中心或使用多参考帧对齐。导出 MovieClip JSON 和 PNG。
+- **位图字体** · 从散图新建或从整张 PNG 切字，预览样文，批量换图、对齐、设置数字等宽和调整字偶间距。导出 Kurot BitmapFont v1 的 `.fnt` 和 PNG。
+- **已有资源** · 按 ⌘O 打开 Atlas 工程、动画或字体成品。0.2.0 起支持只读导入已验证的 TextureMerger v2 字体工程（`.tmf`）。
+
+按 ⌘S 保存可继续编辑的 `.katlas` 工程，按 ⌘E 导出游戏资源。使用旧客户端时，请先确认字体加载器支持 Kurot BitmapFont v1。
 
 本仓库用于分发安装包和版本说明。GitHub 自动生成的 Source code 压缩包只包含本仓库的分发文档。
