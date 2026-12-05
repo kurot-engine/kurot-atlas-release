@@ -6,9 +6,19 @@ Kurot Atlas 是面向游戏开发的序列帧动画编辑器，支持素材复�
 
 适用于 Apple Silicon Mac，最低系统版本为 macOS 14.5。
 
-在 [Releases](https://github.com/kurot-engine/kurot-atlas-release/releases) 中选择版本，下载名称以 `-mac-arm64.dmg` 结尾的安装包。打开镜像，将 Kurot Atlas 拖入「应用程序」。升级时可以用新版替换旧版应用。
+在 [Releases](https://github.com/kurot-engine/kurot-atlas-release/releases) 中选择版本，下载名称以 `-mac-arm64.dmg` 结尾的安装包。打开镜像，将 Kurot Atlas 拖入「应用程序」。请从「应用程序」启动，以便后续安装更新。
 
-如需验证下载，请将同版本的 `SHA256SUMS` 与安装包放在同一目录，在该目录运行 `shasum -a 256 -c SHA256SUMS`。
+如需验证下载，请将同版本的 `SHA256SUMS` 与安装包放在同一目录，在该目录运行以下命令，只校验 DMG。
+
+```sh
+grep -E '[.]dmg$' SHA256SUMS | shasum -a 256 -c -
+```
+
+## 应用内更新
+
+从 0.1.1 开始，应用会自动检查更新。点击状态栏的新版本提示，或选择「Kurot Atlas → 检查更新…」，即可查看说明、下载并重启安装。下载期间可以继续编辑。
+
+**0.1.0 用户**需要先手动安装一次新版 DMG，替换旧版应用。Release 中的 `.app.tar.gz`、`.sig` 和 `latest.json` 供应用内更新使用，无需手动下载。
 
 ## 开始使用
 
